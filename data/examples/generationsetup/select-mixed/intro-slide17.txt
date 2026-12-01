@@ -1,0 +1,15 @@
+## Strings
+
+●
+  Son “cadenas de caracteres”, es decir, palabras o
+  frases:
+     nombre = “Kepa Sakolegi”
+●
+  Podemos acceder a un carácter concreto usando
+  corchetes [ ]:
+     print(nombre[1])
+   ●
+     Los índices empiezan en 0.
+   ●
+     Si queremos empezar por el final → índices negativos.
+     

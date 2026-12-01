@@ -1,0 +1,8 @@
+  
+Funciones: retorno
+● Ejemplo de función que devuelve varios 
+valores en una tupla:
+def firstLast (text):
+    return text[0], text[-1]
+>>> print(firstLast(‘Hola mundo cruel’))
+(‘H’, ‘l’)

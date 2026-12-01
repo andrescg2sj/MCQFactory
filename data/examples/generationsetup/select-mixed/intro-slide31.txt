@@ -1,0 +1,14 @@
+## E/S básica
+
+●
+  Salida:
+  ●
+    Función print()
+       print(“Aquí va una línea\nAquí un \t tabulador”)
+●
+  Entrada:
+  ●
+    Función input()
+       ciudad = input(“Dime el nombre de la ciudad:”)
+       temp = float(input(“Dime su temperatura:”))
+

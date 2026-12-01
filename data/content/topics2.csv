@@ -1,0 +1,96 @@
+Tema,Concepto
+Variables,Comprender qué son las variables y su función en la programación.
+Variables,Conocer las reglas para nombrar variables en Python.
+Variables,"Aprender los tipos de datos que pueden ser almacenados en variables (enteros, flotantes, cadenas, booleanos, etc.)."
+Variables,Saber cómo asignar un valor a una variable y cómo reasignar valores.
+Variables,Entender el concepto de ámbito de una variable (scope) y cómo funciona en Python.
+Variables,Conocer las diferencias entre variables locales y variables globales.
+Variables,"Familiarizarse con las operaciones básicas que se pueden realizar con variables (suma, resta, multiplicación, división, concatenación, etc.)."
+Variables,Practicar la declaración de múltiples variables en una sola línea.
+Variables,Aprender a formatear cadenas de texto con variables utilizando f-strings u otras técnicas.
+Variables,Conocer la diferencia entre variables mutables e inmutables en Python.
+constantes y tipos de datos.,Comprender qué son las constantes y los tipos de datos en programación.
+constantes y tipos de datos.,"Conocer los tipos de datos básicos en Python: enteros, flotantes, cadenas de texto y booleanos."
+constantes y tipos de datos.,Saber cómo declarar e inicializar constantes en Python.
+constantes y tipos de datos.,Aprender a realizar operaciones aritméticas con constantes y tipos de datos numéricos.
+constantes y tipos de datos.,Conocer las reglas de conversión entre diferentes tipos de datos en Python (casting).
+constantes y tipos de datos.,Entender la diferencia entre variables y constantes en Python.
+constantes y tipos de datos.,Familiarizarse con la inmutabilidad de las constantes y los tipos de datos en Python.
+constantes y tipos de datos.,Conocer la importancia de elegir el tipo de datos adecuado para cada situación en programación.
+constantes y tipos de datos.,Practicar la declaración y uso de constantes en programas Python.
+constantes y tipos de datos.,Aplicar los conceptos aprendidos en la manipulación de datos en programas Python.
+Asignaciones; expresiones y operadores; reglas de precedencia.,Comprender el concepto de asignaciones en Python y cómo se utilizan para almacenar valores en variables.
+Asignaciones; expresiones y operadores; reglas de precedencia.,"Conocer los diferentes tipos de expresiones y operadores disponibles en Python, como aritméticos, de comparación, lógicos, de asignación, entre otros."
+Asignaciones; expresiones y operadores; reglas de precedencia.,Familiarizarse con las reglas de precedencia de operadores en Python y cómo afectan el resultado de una expresión.
+Asignaciones; expresiones y operadores; reglas de precedencia.,"Ser capaz de identificar y corregir errores comunes relacionados con asignaciones, expresiones y operadores en Python."
+Asignaciones; expresiones y operadores; reglas de precedencia.,Practicar la creación de expresiones complejas utilizando múltiples operadores y variables.
+Asignaciones; expresiones y operadores; reglas de precedencia.,"Aplicar los conceptos aprendidos en la resolución de problemas y ejercicios prácticos relacionados con asignaciones, expresiones y operadores en Python."
+Entrada/Salida básica.,Saber cómo mostrar datos de salida en la consola utilizando la función `print()`.
+Entrada/Salida básica.,Entender el concepto de cadenas de texto y cómo manipularlas en operaciones de entrada/salida.
+Entrada/Salida básica.,Aprender a formatear la salida de datos utilizando formatos específicos.
+Entrada/Salida básica.,Conocer cómo trabajar con archivos de texto para leer y escribir datos.
+Entrada/Salida básica.,"Entender la diferencia entre modos de apertura de archivos (lectura, escritura, apéndice, etc.)."
+Entrada/Salida básica.,Saber cómo cerrar correctamente los archivos después de su uso para liberar recursos.
+Entrada/Salida básica.,Aprender a manejar excepciones y errores durante operaciones de entrada/salida para garantizar la robustez del programa.
+Entrada/Salida básica.,Conocer técnicas avanzadas de entrada/salida como el uso de la función `input()` y `sys.stdin`.
+Entrada/Salida básica.,Familiarizarse con la serialización de datos para almacenar y recuperar información de manera persistente.
+"Estructuras de control secuenciales, selectivas y repetitivas.",Comprender el concepto de estructuras de control y su importancia en la programación.
+"Estructuras de control secuenciales, selectivas y repetitivas.",Conocer y aplicar estructuras de control secuenciales para ejecutar instrucciones de forma lineal.
+"Estructuras de control secuenciales, selectivas y repetitivas.","Dominar el uso de estructuras de control selectivas (if, else, elif) para tomar decisiones en un programa."
+"Estructuras de control secuenciales, selectivas y repetitivas.",Aprender a anidar estructuras de control selectivas para evaluar múltiples condiciones.
+"Estructuras de control secuenciales, selectivas y repetitivas.","Practicar el uso de operadores lógicos (and, or, not) en las estructuras de control selectivas."
+"Estructuras de control secuenciales, selectivas y repetitivas.",Entender y aplicar estructuras de control repetitivas (bucles) como while y for para ejecutar instrucciones de forma iterativa.
+"Estructuras de control secuenciales, selectivas y repetitivas.",Conocer la diferencia entre bucles while y for y saber cuándo utilizar cada uno.
+"Estructuras de control secuenciales, selectivas y repetitivas.",Aplicar técnicas de control de bucles como break y continue para modificar el flujo de ejecución.
+"Estructuras de control secuenciales, selectivas y repetitivas.","Resolver problemas utilizando estructuras de control secuenciales, selectivas y repetitivas de forma combinada."
+"Estructuras de control secuenciales, selectivas y repetitivas.",Practicar la escritura de algoritmos que involucren distintas estructuras de control para mejorar la lógica de programación.
+Estructuras de datos sencillas.,Comprender qué son las estructuras de datos y por qué son importantes en programación.
+Estructuras de datos sencillas.,"Conocer los tipos básicos de estructuras de datos sencillas, como listas, tuplas y diccionarios."
+Estructuras de datos sencillas.,"Saber cómo declarar, inicializar y acceder a elementos en listas, tuplas y diccionarios."
+Estructuras de datos sencillas.,"Entender las diferencias entre listas, tuplas y diccionarios en cuanto a mutabilidad e inmutabilidad."
+Estructuras de datos sencillas.,Aprender a utilizar métodos y funciones para manipular y operar con estructuras de datos sencillas.
+Estructuras de datos sencillas.,Practicar la creación y manipulación de listas anidadas y diccionarios anidados.
+Estructuras de datos sencillas.,Conocer la importancia de la eficiencia computacional al trabajar con estructuras de datos sencillas.
+Estructuras de datos sencillas.,Aplicar las estructuras de datos sencillas en la resolución de problemas de programación.
+Estructuras de datos sencillas.,Comprender cómo seleccionar la estructura de datos más adecuada para una tarea específica.
+Estructuras de datos sencillas.,Practicar la implementación de algoritmos que utilicen estructuras de datos sencillas para resolver problemas.
+Programación modular: Procedimientos y funciones.,Comprender la diferencia entre procedimientos y funciones en programación.
+Programación modular: Procedimientos y funciones.,Saber cómo definir y llamar a procedimientos y funciones en Python.
+Programación modular: Procedimientos y funciones.,Entender el concepto de paso de parámetros por valor y por referencia en procedimientos y funciones.
+Programación modular: Procedimientos y funciones.,Conocer cómo utilizar parámetros opcionales y argumentos por defecto en funciones.
+Programación modular: Procedimientos y funciones.,Dominar el uso de variables locales y globales en procedimientos y funciones.
+Programación modular: Procedimientos y funciones.,Aprender a devolver valores desde funciones en Python.
+Programación modular: Procedimientos y funciones.,Saber cómo trabajar con funciones recursivas y entender su utilidad en programación modular.
+Programación modular: Procedimientos y funciones.,Conocer buenas prácticas de programación modular para mejorar la legibilidad y mantenibilidad del código.
+Programación modular: Procedimientos y funciones.,Practicar la creación de módulos y la importación de funciones externas en Python.
+Programación modular: Procedimientos y funciones.,Realizar ejercicios y proyectos prácticos que involucren la aplicación de procedimientos y funciones para resolver problemas complejos.
+Programación modular: Tipos de parámetros.,Comprender los conceptos de función y módulo en programación.
+Programación modular: Tipos de parámetros.,"Conocer los diferentes tipos de parámetros de una función en Python: parámetros posicionales, parámetros con valores por defecto, parámetros keyword y parámetros variables."
+Programación modular: Tipos de parámetros.,Saber cómo definir y utilizar una función con diferentes tipos de parámetros en Python.
+Programación modular: Tipos de parámetros.,Entender la importancia de la modularidad en la programación y cómo los diferentes tipos de parámetros pueden influir en la reutilización del código.
+Programación modular: Tipos de parámetros.,Practicar la creación y llamada de funciones con distintos tipos de parámetros para resolver problemas variados.
+Programación modular: Tipos de parámetros.,Dominar la manipulación de parámetros en funciones para lograr una mayor flexibilidad y eficiencia en el código.
+Programación modular: Ámbito.,Comprender el concepto de programación modular y su importancia en la organización y mantenimiento de código.
+Programación modular: Ámbito.,Conocer el concepto de ámbito en programación y cómo se aplica en Python.
+Programación modular: Ámbito.,Entender la diferencia entre variables locales y variables globales.
+Programación modular: Ámbito.,Saber cómo se declara y se utiliza una función en Python.
+Programación modular: Ámbito.,Conocer la importancia de respetar el ámbito de las variables para evitar errores y conflictos en el código.
+Programación modular: Ámbito.,Practicar la escritura de funciones dentro de funciones y la manipulación de variables locales y globales.
+Programación modular: Ámbito.,"Aprender sobre el uso de la palabra clave ""global"" para modificar variables globales dentro de una función."
+Programación modular: Ámbito.,Identificar posibles problemas de ámbito y cómo solucionarlos en el código.
+Programación modular: Ámbito.,Practicar la creación de módulos y el uso de import para reutilizar funciones en diferentes partes de un programa.
+Programación modular: Ámbito.,Realizar ejercicios y proyectos que requieran el uso adecuado del ámbito en la programación modular en Python.
+Programación modular: Sobrecarga.,Comprender el concepto de programación modular y su importancia en el desarrollo de software.
+Programación modular: Sobrecarga.,Conocer la sobrecarga de funciones y métodos en Python.
+Programación modular: Sobrecarga.,Aprender a definir y utilizar funciones y métodos sobrecargados en Python.
+Programación modular: Sobrecarga.,Entender cómo funciona la resolución de sobrecarga en Python y cómo se determina qué función o método llamar en función de los argumentos proporcionados.
+Programación modular: Sobrecarga.,Practicar la creación de clases y métodos sobrecargados para mejorar la legibilidad y reutilización del código.
+Programación modular: Sobrecarga.,Explorar ejemplos prácticos de uso de la sobrecarga en Python para resolver problemas específicos de programación.
+Programación modular: Recursividad.,Comprender el concepto de recursividad y cómo se implementa en Python.
+Programación modular: Recursividad.,Ser capaz de identificar problemas que puedan ser resueltos de forma recursiva.
+Programación modular: Recursividad.,Conocer los casos base y los casos recursivos en la implementación de funciones recursivas.
+Programación modular: Recursividad.,Entender la pila de llamadas y cómo se gestiona en las funciones recursivas.
+Programación modular: Recursividad.,Practicar la resolución de problemas utilizando la recursividad de manera eficiente.
+Programación modular: Recursividad.,Conocer las ventajas y desventajas de utilizar la recursividad en comparación con otros enfoques.
+Programación modular: Recursividad.,Ser capaz de optimizar la recursividad mediante técnicas como la memorización o la cola de recursión.
+Programación modular: Recursividad.,Aplicar la recursividad en la resolución de problemas prácticos en programación.

@@ -1,0 +1,10 @@
+  
+Llamadas encadenadas
+● Dentro de una función, se puede llamar a 
+otras funciones:
+● Ejemplo:
+def multiplicar (a, b):
+    resultado = 0
+    while (b > 0):
+        resultado = sumar(resultado, a)
+        b--

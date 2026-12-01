@@ -1,0 +1,8 @@
+  
+Recursividad
+● También llamada recursión o recurrencia.
+● Un método puede llamarse a sí mismo:
+● Si se hace mal → desbordamiento de pila (stack 
+overflow).
+● Si se hace bien → recursividad.
+– Difícil, pero elegante :)

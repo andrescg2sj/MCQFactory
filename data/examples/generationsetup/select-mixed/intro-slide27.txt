@@ -1,0 +1,13 @@
+## Listas
+
+●
+  Operaciones con listas:
+   ●
+     Insertar:
+  lista = lista + [‘hola’, ‘mundo’] # Al final
+  lista = [‘hola’, ‘mundo’] + lista # Al principio
+  lista[1:2] = [‘hola’, ‘mundo’] # Entre el 2o y 3o
+   ●
+     Multiplicar:
+  lista = lista * 3 # Triplica los elementos de la lista
+  

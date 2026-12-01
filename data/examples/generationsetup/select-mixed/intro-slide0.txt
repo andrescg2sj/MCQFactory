@@ -1,0 +1,12 @@
+## Índice
+●
+  Hola mundo.
+●
+  Variables y tipos de datos.
+●
+  Entrada/Salida básica.
+●
+  Condicionales.
+●
+  Bucles.
+

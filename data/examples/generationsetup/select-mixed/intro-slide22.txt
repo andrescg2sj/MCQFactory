@@ -1,0 +1,16 @@
+## Listas
+
+●
+  A veces, queremos guardar varios datos en un
+  mismo sitio.
+  ●
+    En lugar de hacer esto:
+      edad1 = 18
+      edad2 = 19
+      edad3 = 18
+      edad4 = 17
+      edad5 = 20
+  ●
+    Podemos crear una lista así:
+      edades = [ 18, 19, 18, 17, 20 ];
+      

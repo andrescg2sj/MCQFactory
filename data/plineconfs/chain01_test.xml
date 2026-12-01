@@ -1,0 +1,22 @@
+<profile>
+    <!-- Primera versión de los tipos de pregunta propuestos en el 
+        documento "Tipos de ejercicios - justificación.odt"-->
+    <name>chain01_test</name>
+    <content path="data/content/topics3-1.csv" />
+    <!-- prompt: see egmod-dif3 in docgensetupid.py -->
+    <chain>
+        <prompt key="1">Escribe una lista de pasos concretos o habilidades cognitivas
+         que puede requerir la comprensión de la siguiente idea para un estudiante de programación.
+    "{idea}"
+                                            
+        </prompt>
+        <prompt key="2">Escoge uno de los puntos de tu respuesta anterior y explica brevemente su importancia.
+        </prompt>
+    </chain>
+    <parameters>
+	    <parameter name="question_type" import="egmod-dif31" />
+        <parameter name="additional_instructions" import="egmod-dif31" />
+    </parameters>
+
+    <generative-model>gpt-4o-mini-2024-07-18</generative-model>
+</profile>

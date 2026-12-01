@@ -1,0 +1,17 @@
+## Listas
+
+●
+  Características importantes de las listas en
+  Python:
+  ●
+    Están ordenadas.
+  ●
+    Pueden contener cualquier número de elementos
+    y de distintos tipos.
+  ●
+    Los elementos pueden accederse por su índice.
+  ●
+    Se puede anidar listas dentro de otras listas.
+  ●
+    Son mutables y dinámicas, pueden cambiar.
+    

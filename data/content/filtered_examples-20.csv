@@ -1,0 +1,176 @@
+Filename,Competencies,Tags,Difficulty,Content,Processed Content
+0007-PintarUnaPared.txt, instrucciones secuenciales y operaciones aritméticas, #secuencial, Fácil,"Define la altura y anchura de una pared, así como el número de ventanas (1 m2) y puertas (1.6 m2) y calcula la cantidad de litros de pintura necesarios (1 litro → 10 m2).
+
+DIFICULTAD: Fácil
+COMPETENCIAS: instrucciones secuenciales y operaciones aritméticas
+ETIQUETAS: #secuencial","Se requiere establecer las medidas de altura y anchura de una pared, además de determinar la cantidad de ventanas (1 m2) y puertas (1.6 m2) en ella. Posteriormente, se debe calcular la cantidad de litros de pintura necesarios, considerando que 1 litro cubre un área de 10 m2."
+0009-Cambio.txt, instrucciones secuenciales y operaciones aritméticas, #secuencia, Fácil,"Define el coste de una compra y el dinero que se ha pagado para devolver los cambios en monedas de 2 €, 1 €, 50 c., 20 c., 10 c., 5 c. y 1c.:
+
+DIFICULTAD: Fácil
+COMPETENCIAS: instrucciones secuenciales y operaciones aritméticas
+ETIQUETAS: #secuencia","Se solicita determinar el coste de una compra y el monto pagado para facilitar el cambio en monedas de diferentes denominaciones, incluyendo monedas de 2 €, 1 €, 50 c., 20 c., 10 c., 5 c. y 1 c."
+0014-Museo.txt, #operaciones-logicas #entrada-y-salida-basica #control-de-flujo,, Fácil,"Pide la edad para calcular el precio de la entrada al museo:
+	- Los menores de 5 años entran gratis.
+	- Los menores de 18 años tienen tarifa joven: 5 €.
+	- Los adultos entre 19 y 64 años tienen tarifa normal: 10 €.
+	- Los adultos mayores de 65 años tienen tarifa senior: 7 €.
+	- Los miércoles la entrada es gratuita para todo el mundo.
+
+DIFICULTAD: Fácil
+COMPETENCIAS: #operaciones-logicas #entrada-y-salida-basica #control-de-flujo","El cálculo del precio de la entrada al museo se basa en la edad del visitante:
+- Menores de 5 años: entrada gratuita.
+- Entre 5 y 18 años: tarifa joven de 5 €.
+- Entre 19 y 64 años: tarifa normal de 10 €.
+- Mayores de 65 años: tarifa senior de 7 €.
+- Los miércoles la entrada es gratuita para todos los visitantes."
+0016-Trivial.txt, #comparaciones-de-datos #entrada-y-salida-basica #alternativa #bucle,, Fácil,"Programa un trivial con 3 preguntas y 3 alternativas:
+
+DIFICULTAD: Fácil
+COMPETENCIAS: #comparaciones-de-datos #entrada-y-salida-basica #alternativa #bucle",Se propone la creación de un trivial que contenga 3 preguntas y 3 alternativas.
+0023-Calculadora.txt, #operaciones matematicas #entrada-y-salida-basica #comparaciones-de-datos #alternativa,, Fácil,"Muestra un menú con operaciones aritméticas básicas y cuando se elija una opción, solicita los operandos y realiza el cálculo:
+
+DIFICULTAD: Fácil
+COMPETENCIAS: #operaciones matematicas #entrada-y-salida-basica #comparaciones-de-datos #alternativa","Se presenta un menú que incluye operaciones aritméticas fundamentales. Una vez seleccionada una opción, se solicita la introducción de los operandos correspondientes y se lleva a cabo el cálculo requerido."
+0024-Piedra.txt, #entrada-y-salida-basica #comparaciones-de-datos #alternativa #bucle,, Fácil,"Juega al piedra-papel-tijera contra el ordenador, al mejor de 3 partidas: 
+
+DIFICULTAD: Fácil
+COMPETENCIAS: #entrada-y-salida-basica #comparaciones-de-datos #alternativa #bucle","Se plantea la posibilidad de jugar al piedra-papel-tijera contra el ordenador, compitiendo en un total de 3 partidas."
+0038-AngryBirds.txt, #entrada-y-salida-basica #números-aleatorios #condicionales,, Media,"Define una distancia aleatoria entre 5 y 100 m para el cerdito y solicita la velocidad en m/s y el ángulo en grados al jugador. Si el pájaro pasa a menos de 1 m del cerdito,
+punto para el jugador. Si no, pierde un pájaro (tiene 3 inicialmente):
+
+DIFICULTAD: Media
+COMPETENCIAS: #entrada-y-salida-basica #números-aleatorios #condicionales","Se establece una distancia al azar entre 5 y 100 metros para el cerdito. Se solicita al jugador la velocidad en metros por segundo y el ángulo en grados. Si el pájaro pasa a menos de 1 metro del cerdito, se otorga un punto al jugador. En caso contrario, el jugador pierde un pájaro (inicialmente tiene 3)."
+0039-Estadística.txt, #entrada-y-salida-basica,, Fácil,"Recibe 10 alturas en cm por teclado y calcula la media, la desviación típica, el máximo y el mínimo:
+
+DIFICULTAD: Fácil
+COMPETENCIAS: #entrada-y-salida-basica","El programa solicita al usuario ingresar 10 alturas en centímetros. Luego, se calcula la media, la desviación típica, el valor máximo y el valor mínimo de las alturas ingresadas."
+0040-Penalty.txt, #entrada-y-salida-basica #números-aleatorios,, Media,"Tanda de penalties (al mejor de 5, si no hay empates) contra el ordenador:
+
+DIFICULTAD: Media
+COMPETENCIAS: #entrada-y-salida-basica #números-aleatorios","La actividad consiste en realizar una serie de lanzamientos de penaltis contra el ordenador, en un formato al mejor de 5, sin posibilidad de empates."
+0052-ArrayOrdenado.txt, #entrada-y-salida-basica #bucle #alternativa #listas,, Fácil,"Crea una lista. Solicita un entero por teclado, y almacénalo en la lista solo si es >= que el anterior número almacenado (para el primer número, que sea >=0). Repite el anterior paso hasta rellenar la lista con 10 enteros. Muestra el contenido de la lista
+
+DIFICULTAD: Fácil
+COMPETENCIAS: #entrada-y-salida-basica #bucle #alternativa #listas","Se genera una lista con la restricción de que cada número ingresado por teclado debe ser mayor o igual que el número previamente almacenado en la lista (para el primer número, debe ser mayor o igual que cero). Este proceso se repite hasta que la lista esté completa con 10 enteros. Finalmente, se muestra el contenido de la lista."
+0053-BuscaOrdenada.txt, #entrada-y-salida-basica #comparaciones-de-datos #alternativa,, Fácil,"Crea una lista con los 100 primeros números naturales. Solicita un número y búscalo en la lista haciendo el mínimo número de búsquedas:
+
+DIFICULTAD: Fácil
+COMPETENCIAS: #entrada-y-salida-basica #comparaciones-de-datos #alternativa",Se plantea la creación de una lista que contenga los primeros 100 números naturales. Luego se solicita un número y se busca en la lista con la menor cantidad de búsquedas posible.
+0055-Cesar.txt, #entrada-y-salida-basica #comparaciones-de-datos #alternativa,, Media,"Recibe una frase y un desplazamiento y cifra la frase con el algoritmo del Cesar (desplazar n posiciones cada letra):
+
+DIFICULTAD: Media
+COMPETENCIAS: #entrada-y-salida-basica #comparaciones-de-datos #alternativa","El proceso consiste en tomar una frase y aplicarle un cifrado utilizando el algoritmo del Cesar, el cual desplaza cada letra un número determinado de posiciones en el alfabeto."
+0056-vigenere.txt, #entrada-y-salida-basica #comparaciones-de-datos #alternativa,, Media,"Recibe una frase y una clave numérica y cifra la frase con el algoritmo de Vigenere (si la clave es abc, desplazar a posiciones la 1a letra, b posiciones la 2a , c posiciones la 3a, a posiciones la 4a y así sucesivamente):
+
+DIFICULTAD: Media
+COMPETENCIAS: #entrada-y-salida-basica #comparaciones-de-datos #alternativa",Se proporciona una frase y una clave numérica para cifrar la frase utilizando el algoritmo de Vigenere. La clave determina el desplazamiento de cada letra de la frase a cifrar.
+0059-Sieteymedia.txt, #entrada-y-salida-basica #comparaciones-de-datos #alternativa,, Media,"Define un array con las 40 cartas de la baraja española (los palos no importan) y permite jugar a la 7 y media:
+
+DIFICULTAD: Media
+COMPETENCIAS: #entrada-y-salida-basica #comparaciones-de-datos #alternativa","Se plantea la necesidad de crear un conjunto de 40 cartas correspondientes a la baraja española, sin hacer distinción de los palos. Además, se menciona la posibilidad de implementar un juego de cartas conocido como ""7 y media""."
+0060-Mastermind.txt, #entrada-y-salida-basica #comparaciones-de-datos #bucle #alternativa,, Media,"Juego en el que el ordenador inventa una combinación de 4 números del 1 al 6 y da 10 intentos para adivinarlo. Tras cada intento indicará cuántos números son parte del secreto y cuántos están en su posición correcta:
+
+DIFICULTAD: Media
+COMPETENCIAS: #entrada-y-salida-basica #comparaciones-de-datos #bucle #alternativa","Se presenta un juego en el cual el ordenador genera una combinación de 4 números del 1 al 6. Se otorgan 10 oportunidades para tratar de adivinar dicha combinación. Después de cada intento, se informará cuántos números coinciden con la combinación secreta y cuántos están en la posición correcta."
+0068-Morse.txt, #cadenas,, Media,"Prepara una lista con todas las letras del alfabeto y otra lista con sus equivalentes en código Morse en el mismo orden. Recibe una frase por teclado y muéstrala en código Morse.
+
+DIFICULTAD: Media
+COMPETENCIAS: #cadenas","Se debe crear una lista que contenga todas las letras del alfabeto y otra lista con sus respectivos equivalentes en código Morse, manteniendo el mismo orden. Luego, se debe introducir una frase a través del teclado y mostrarla en código Morse."
+0075-Ahorcado.txt, #entrada-y-salida-basica #comparaciones-de-datos #lista #alternativa,, Media,"Define una palabra secreta en el código de tu programa y pide por teclado letras hasta completar la palabra secreta. Muestra en todo momento las letras correctas y las letras incorrectas, así como el número de intentos y la palabra que está siendo adivinada con – en las letras aún no encontradas.
+
+DIFICULTAD: Media
+COMPETENCIAS: #entrada-y-salida-basica #comparaciones-de-datos #lista #alternativa","En el contexto de la programación para estudiantes, se plantea la necesidad de establecer una palabra secreta en el código del programa. Se propone solicitar al usuario la introducción de letras a través del teclado hasta lograr descifrar la palabra secreta. Durante este proceso, se debe mostrar de manera continuada tanto las letras acertadas como las erróneas, junto con la cantidad de intentos realizados. Además, se sugiere visualizar la palabra en proceso de ser adivinada, sustituyendo las letras aún no descubiertas por un guion (-)."
+0076-Fajardo.txt, #entrada-y-salida-basica #comparaciones-de-datos #lista #alternativa #bucle,, Media,"El departamento de Recursos Humanos de una empresa cuenta con un listado de todos los trabajadores de la empresa. De cada trabajador se conoce su Nombre, Departamento, Sexo, Salario
+
+DIFICULTAD: Media
+COMPETENCIAS: #entrada-y-salida-basica #comparaciones-de-datos #lista #alternativa #bucle","En una empresa, el departamento de Recursos Humanos tiene un registro de todos los empleados. Para cada empleado se registra su nombre, departamento, sexo y salario."
+0084-Calculadora.txt," #funciones, #alternativa, #bucle",, Media,"Programa una calculadora que use las funciones sumar(op1, op2), double restar(op1, op2), double multiplicar(op1, op2), double dividir(op1, op2) y menu():
+
+DIFICULTAD: Media
+COMPETENCIAS: #funciones, #alternativa, #bucle","Desarrolla una calculadora que hace uso de las siguientes funciones: sumar(op1, op2), restar(op1, op2), multiplicar(op1, op2), dividir(op1, op2) y menu()."
+0085-BinarioADecimal.txt," #funciones, #alternativa, #bucle",, Facil,"Programa una función que reciba un string con un número binario y devuelva el número entero correspondiente:
+
+DIFICULTAD: Facil
+COMPETENCIAS: #funciones, #alternativa, #bucle",Se solicita la creación de una función que pueda recibir como argumento un string que represente un número binario y que sea capaz de devolver el equivalente entero de dicho número.
+0098-Ahorcado.txt, #entrada-y-salida-basica #comparaciones-de-datos #funciones #lista #alternativa #bucle,, Dificil,"Juego del ahorcado:
+
+DIFICULTAD: Dificil
+COMPETENCIAS: #entrada-y-salida-basica #comparaciones-de-datos #funciones #lista #alternativa #bucle",El juego del ahorcado es un pasatiempo en el que se debe adivinar una palabra mediante la inferencia de las letras que la componen.
+0099-TresEnRaya.txt, #entrada-y-salida-basica #comparaciones-de-datos #funciones #lista #alternativa #bucle,, Dificil,"Juego en el que habrá una variable booleana para decidir a quién le toca jugar (CPU o ser humano) y los siguientes métodos:
+
+DIFICULTAD: Dificil
+COMPETENCIAS: #entrada-y-salida-basica #comparaciones-de-datos #funciones #lista #alternativa #bucle",Se propone un juego que incluirá una variable booleana para determinar el turno de juego (ya sea de la CPU o del jugador) y una serie de métodos adicionales.
+0100-HundirLaFlota.txt, #entrada-y-salida-basica #comparaciones-de-datos #funciones #lista #alternativa #bucle,, Dificil,"Juego en el que habrá 1 tablero de 10x10 para cada jugador donde se colocarán de forma vertical u horizontal los siguientes barcos:
+
+DIFICULTAD: Dificil
+COMPETENCIAS: #entrada-y-salida-basica #comparaciones-de-datos #funciones #lista #alternativa #bucle","En un juego, se incluirá un tablero de dimensiones 10x10 para cada participante. Los barcos a disposición podrán ser colocados en posición vertical u horizontal dentro de estos tableros."
+0101-Switch.txt, #entrada-y-salida-basica #comparaciones-de-datos #funciones #lista #alternativa #bucle,, Dificil,"Juego en el que se dispone una matriz de 8x8 con luces encendidas y apagadas. Cada vez que se elige una celda, se cambia de estado las luces de arriba, abajo, izquierda y derecha (si las hubiera). El objetivo es apagarlas todas.
+
+DIFICULTAD: Dificil
+COMPETENCIAS: #entrada-y-salida-basica #comparaciones-de-datos #funciones #lista #alternativa #bucle","El juego involucra una matriz de dimensiones 8x8 con luces en dos estados, encendidas y apagadas. Al seleccionar una celda, se altera el estado de las luces adyacentes en las direcciones arriba, abajo, izquierda y derecha. El propósito del juego es apagar todas las luces encendidas."
+0102-VidaConwai.txt, #entrada-y-salida-basica #comparaciones-de-datos #funciones #lista #alternativa #bucle,, Dificil,"Definir un patrón inicial de celdas vivas y muertas en una lista de 20x20. En un bucle infinito, calcular las siguientes generaciones:
+
+DIFICULTAD: Dificil
+COMPETENCIAS: #entrada-y-salida-basica #comparaciones-de-datos #funciones #lista #alternativa #bucle","Se plantea la necesidad de establecer un patrón inicial de celdas vivas y muertas en una lista de dimensiones 20x20. Posteriormente, se requiere la implementación de un bucle que permita calcular las generaciones futuras de este patrón de forma continua."
+0103-Parking.txt,#comparaciones-de-datos #funciones #lista #alternativa #bucle,, Media,"Crear una lista multidimensional para almacenar la información de ocupación de un parking:
+
+DIFICULTAD: Media
+COMPETENCIAS:#comparaciones-de-datos #funciones #lista #alternativa #bucle",Se propone la creación de una lista multidimensional para almacenar la información de ocupación de un parking.
+0106-MatrizIdentidad.txt, #funciones #lista #bucle,, Facil,"Programa una función que reciba un entero dimensión y devuelva una lista bidimensional con la matriz identidad de esa dimensión:
+
+DIFICULTAD: Facil
+COMPETENCIAS: #funciones #lista #bucle","Se solicita la creación de una función que tome un número entero llamado ""dimensión"" como parámetro, y que retorne una lista bidimensional que represente una matriz identidad de la dimensión especificada."
+0107-Matrices.txt, #funciones #lista #bucle,, Media,"Programa una función que reciba dos matrices de las mismas dimensiones y devuelva la matriz suma:
+
+DIFICULTAD: Media
+COMPETENCIAS: #funciones #lista #bucle
+
+
+Programa una función que reciba dos matrices y devuelva la matriz producto:
+
+DIFICULTAD: Media
+COMPETENCIAS: #funciones #lista #bucle","Se requiere desarrollar una función que pueda recibir dos matrices del mismo tamaño y devolver como resultado la suma de dichas matrices. Asimismo, es necesario implementar una función que pueda recibir dos matrices y devolver como resultado el producto de las mismas."
+0108-LimpiaMatrices.txt, #funciones #lista #bucle,, Media,"Programa una función que reciba una matriz y devuelva la misma matriz eliminando las filas y/o columnas que tengan solo ceros:
+
+DIFICULTAD: Media
+COMPETENCIAS: #funciones #lista #bucle",Se requiere la implementación de una función que tome como entrada una matriz y retorne la misma matriz después de haber eliminado las filas y/o columnas que contengan exclusivamente ceros.
+0109-CuadradoMagico.txt, #funciones #lista #bucle,, Facil,"Programa una función reciba una lista bidimensional y devuelva True si es un cuadrado mágico (todas sus filas y columnas suman lo mismo).
+
+DIFICULTAD: Facil
+COMPETENCIAS: #funciones #lista #bucle","Se propone la creación de una función que pueda analizar una lista bidimensional y determinar si se trata de un cuadrado mágico, lo cual implica que la suma de todas sus filas y columnas sea igual."
+0114-Facturas.txt," #funciones, #alternativa, #bucle, #diccionario",, Facil,"Crea un diccionario donde la clave sea el código de factura y el valor la cantidad pendiente de cobro. Programa una función que reciba ese diccionario y devuelva el total pendiente de cobro. Programa una función que reciba ese diccionario y devuelva la factura con mayor importe.
+
+DIFICULTAD: Facil
+COMPETENCIAS: #funciones, #alternativa, #bucle, #diccionario","Se puede diseñar una estructura de datos que represente un diccionario en el cual las claves correspondan a códigos de factura y los valores a la cantidad pendiente por cobrar asociada a cada factura. Se requiere implementar una función que tome como entrada este diccionario y devuelva la suma total de las cantidades pendientes. Además, se necesita una función adicional que reciba el mismo diccionario y retorne la factura con el importe más elevado."
+0115-Morse.txt," #funciones, #alternativa, #bucle, #diccionario",, Facil,"Crea un diccionario donde las claves sean letras y números y los valores sean su equivalente en código Morse. Crea una función que reciba un texto y el diccionario anteriormente creado y devuelva el mismo texto en código Morse.
+
+DIFICULTAD: Facil
+COMPETENCIAS: #funciones, #alternativa, #bucle, #diccionario","Se propone la creación de un diccionario que mapea letras y números a su representación en código Morse. Además, se plantea la implementación de una función que toma un texto y el diccionario mencionado para convertir el texto a código Morse."
+0116-Traducciones.txt," #funciones, #alternativa, #bucle, #diccionario",, Facil,"Crea un diccionario donde las claves sean palabras en inglés y los valores sus traducciones a castellano. Crea una función que reciba un texto en inglés y el diccionario anteriormente creado y devuelva el mismo texto sustituyendo cada palabra encontrada en el diccionario por su correspondiente en castellano.
+
+DIFICULTAD: Facil
+COMPETENCIAS: #funciones, #alternativa, #bucle, #diccionario","Se propone la creación de un diccionario que tenga palabras en inglés como claves y sus respectivas traducciones al castellano como valores. Se plantea además la elaboración de una función que tome como entrada un texto en inglés y el diccionario previamente creado, y que retorne el mismo texto reemplazando cada palabra encontrada en el diccionario por su equivalente en castellano."
+0117-Horas.txt," #funciones, #alternativa, #bucle, #lista",, Facil,"Crea una lista para almacenar varias horas (horas, minutos, segundos). Programa una función que actualice todas las horas de la lista al siguiente segundo.
+
+DIFICULTAD: Facil
+COMPETENCIAS: #funciones, #alternativa, #bucle, #lista","Se propone la creación de una lista que permita almacenar diferentes unidades de tiempo, específicamente horas, minutos y segundos. Además, se sugiere la implementación de una función que tenga la capacidad de actualizar todas las horas presentes en la lista incrementándolas en un segundo."
+0118-Fechas.txt," #funciones, #alternativa, #bucle, #lista",, Facil,"Crea una lista para almacenar varias fechas (dia, mes, año). Programa una función que actualice todas las fechas de la lista al siguiente día, teniendo en cuenta años bisiestos: Años múltiplos de 4. Pero que no sean múltiplos de 100. Salvo si son múltiplos de 400, que entonces sí.
+
+DIFICULTAD: Facil
+COMPETENCIAS: #funciones, #alternativa, #bucle, #lista","Se requiere la creación de una lista para almacenar múltiples fechas, cada una compuesta por día, mes y año. Se debe implementar una función que actualice todas las fechas de la lista al día siguiente, considerando las reglas de años bisiestos: los años que son múltiplos de 4, excepto aquellos que son múltiplos de 100, a menos que sean múltiplos de 400, en cuyo caso sí serán años bisiestos."
+0121-Cilindros.txt, #funcion #bucle #lista,, Facil,"Crea una lista para almacenar varios cilindros(radio, altura, coste del m3). Programa una función que reciba esa lista de cilindros y devuelva el cilindro con mayor coste de producción.
+
+DIFICULTAD: Facil
+COMPETENCIAS: #funcion #bucle #lista","Se propone la creación de una lista destinada a almacenar información sobre varios cilindros, incluyendo el radio, la altura y el coste por metro cúbico. Además, se plantea el desarrollo de una función que tome como entrada dicha lista de cilindros y determine cuál de ellos tiene el mayor coste de producción."
+0122-Fracciones.txt, #funcion #bucle #lista,, Media,"Crea una lista para almacenar varias fracciones (numerador, denominador). Programa varias funciones para calcular la suma, resta, multiplicación y división de dos fracciones. Programa una función para simplificar una fracción.
+
+DIFICULTAD: Media
+COMPETENCIAS: #funcion #bucle #lista","Se propone la creación de una lista destinada a almacenar múltiples fracciones, compuestas por un numerador y un denominador. Se plantea la elaboración de diversas funciones con el fin de llevar a cabo operaciones de suma, resta, multiplicación y división entre dos fracciones. Además, se sugiere la implementación de una función diseñada para simplificar una fracción."
+0123-Personajes.txt, #funcion #bucle #lista #diccionario,, Media,"Crea un diccionario para almacenar la posición en pantalla de cada personaje en un videojuego. La clave será el nombre del personaje y el valor será un diccionario con un valor para la clave x y otro para la clave y. Programa una función que reciba el diccionario de personajes y una posición (x, y) y devuelva el nombre del personaje que esté más cerca a esa posición. Programa una función que reciba el diccionario de personajes y devuelva un diccionario con los dos personajes que se encuentran más cerca entre sí.
+
+DIFICULTAD: Media
+COMPETENCIAS: #funcion #bucle #lista #diccionario","Se requiere diseñar un diccionario que almacene la posición en pantalla de cada personaje en un videojuego. En este diccionario, la clave será el nombre del personaje y el valor asociado será otro diccionario que contenga un valor para la coordenada x y otro valor para la coordenada y. Se debe implementar una función que acepte como argumentos el diccionario de personajes y una posición (x, y), y retorne el nombre del personaje que se encuentre más cercano a esa posición. Además, se debe programar una función que tome como entrada el diccionario de personajes y devuelva un nuevo diccionario con los dos personajes que estén más próximos entre sí en la pantalla."
+0124-Agenda.txt, #funcion #bucle #diccionario,, Media,"Crea un diccionario para almacenar los datos de una agenda de contactos (nombre, apellidos, teléfono, email). Programa funciones para gestionar las altas, bajas y modificaciones de la agenda. Programa funciones para buscar contactos por nombre y por teléfono en la agenda.
+
+DIFICULTAD: Media
+COMPETENCIAS: #funcion #bucle #diccionario","Se propone el desarrollo de un diccionario que permita almacenar información relacionada con una agenda de contactos. Esta información incluirá el nombre, apellidos, teléfono y correo electrónico de cada contacto. Además, se requerirá la implementación de funciones que posibiliten la gestión de altas, bajas y modificaciones en la agenda. Asimismo, será necesario programar funciones que posibiliten la búsqueda de contactos por nombre y teléfono dentro de la agenda de contactos."

@@ -1,0 +1,10 @@
+## Hola mundo
+
+●
+  print() es una función:
+  ●
+     Sus argumentos van entre paréntesis.
+  ●
+     Imprime por pantalla lo que le pasemos como
+     argumento.
+

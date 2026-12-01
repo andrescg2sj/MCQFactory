@@ -1,0 +1,10 @@
+  
+Funciones: argumentos
+● Si queremos que tenga un número indefinido 
+de argumentos:
+def sumatorio(*nums):
+    suma = 0
+    for num in nums:
+        suma = suma + num
+    return suma
+# nums se comporta como una tupla

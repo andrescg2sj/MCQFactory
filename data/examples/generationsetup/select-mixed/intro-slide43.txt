@@ -1,0 +1,17 @@
+## break y else
+
+●
+  Si vamos a romper un for o while con un break, podemos
+  poner un else para cubrir el caso en el que no se ha
+  salido por break.
+●
+  Ejemplo: busco números pares en una lista
+     for numero in [23, 3, 67, 12, 55]:
+         if (numero % 2 == 0):
+              print(f’{numero} es par’)
+              break
+     else:
+         print(‘No hay números pares en la lista’)
+                  
+                  
+ 

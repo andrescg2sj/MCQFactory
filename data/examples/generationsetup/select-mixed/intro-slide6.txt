@@ -1,0 +1,15 @@
+## Comentarios
+
+●
+  Es muy importante comentar nuestro código:
+  ●
+    Mejor explicar significado que sintaxis:
+      –  Mal comentario: (a >= 65) # es a mayor que 65?
+      – Buen comentario: (a >= 65) # está jubilado?
+  ●
+    Comentar → Documentar.
+●
+  Cómo:
+    # Comentario de línea
+    ’’’ Bloque de comentario ’’’
+    

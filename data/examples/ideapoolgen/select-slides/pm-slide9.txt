@@ -1,0 +1,8 @@
+  
+Funciones
+● Elementos importantes:
+● Ámbito: ¿quién puede llamar a este módulo?
+● Tipo de dato de retorno: ¿qué devuelve?
+● Argumentos: ¿qué datos necesita?
+● Código: ¿cómo obtiene el resultado a partir de los 
+argumentos?

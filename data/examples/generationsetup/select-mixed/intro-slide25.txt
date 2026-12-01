@@ -1,0 +1,11 @@
+## Listas
+
+●
+  Si no defines inicio o fin en un rango o stride,
+  se entiende que empiezan desde 0 y terminan
+  al final de la lista.
+●
+  Llamadas interesantes:
+  print(lista[::-1]) # Imprime la lista de atrás a delante
+  copia = lista[:] # Hace una copia de lista
+  

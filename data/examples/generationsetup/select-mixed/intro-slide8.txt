@@ -1,0 +1,13 @@
+## Variables
+
+●
+  Los datos de un programa se almacenan en
+  unas “cajas” denominadas variables.
+  ●
+    En función de qué queramos guardar, necesitamos
+    una tipo de caja u otra:
+     – Número entero → int
+     – Número decimal → float
+     – Frase → str
+     – Lógico → bool
+     

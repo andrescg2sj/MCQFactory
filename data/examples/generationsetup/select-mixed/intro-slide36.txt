@@ -1,0 +1,12 @@
+# if encadenados
+
+if (edad < 4):
+   tarifa = 0 # tarifa infantil
+elif (edad < 18):
+   tarifa = 1 # tarifa juvenil
+elif (edad < 65):
+   tarifa = 2 # tarifa adulta
+else:
+   tarifa = 3 # tarifa jubilación
+
+

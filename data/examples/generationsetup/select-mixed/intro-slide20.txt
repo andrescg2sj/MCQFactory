@@ -1,0 +1,9 @@
+## Strings
+
+●
+  Strings con formato:
+    print(f‘El nombre de usuario
+    {username} accedió al sistema el
+    {fecha} por última vez’)
+    https://realpython.com/python-string-formatting/
+              

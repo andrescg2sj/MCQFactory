@@ -1,0 +1,22 @@
+## while
+                                
+  while (condición):
+     # código-while
+●
+  Si se cumple la condición, ejecutamos el bloque de
+  código dentro del while.
+●
+  Si no, salimos.
+   ●
+     Es habitual que dentro del código-while haya algo que
+     modifique el valor de la condición.
+      – Si no → bucle infinito.
+                   while
+●
+  Ejemplo:
+    i = 10
+    while (i > 0):
+      print(i)
+      i = i - 1
+      
+      

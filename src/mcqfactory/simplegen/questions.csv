@@ -1,0 +1,29 @@
+20240830-130730,temperature,0.7
+20240830-130842,temperature,0.7
+20240830-130944,temperature,0.7
+20240830-130944,prompt,"Escribe una pregunta de test para un curso introductorio de Python\nEscribe primero la pregunta. Debajo, escribe [Respuesta:] y la respuesta correcta. Debajo, escribe tres distractores, cada uno precedido por la etiqueta [Distractor:]"
+20240830-130944,model-fingerprint,1-2c6c4731bbd4c975
+20240830-130944,temperature,0.7
+20240830-130944,prompt,"Escribe una pregunta de test para un curso introductorio de Python\nEscribe primero la pregunta. Debajo, escribe [Respuesta:] y la respuesta correcta. Debajo, escribe tres distractores, cada uno precedido por la etiqueta [Distractor:]"
+20240830-130944,model-fingerprint,1-2c6c4731bbd4c975
+20240830-130947,answer,¿Cuál es el resultado de la siguiente operación en Python?\n\n```python\nresultado = 10 / 3\nprint(resultado)\n```\n\n[Respuesta:] El resultado es 3.3333333333333335.\n\n[Distractor:] El resultado es 3.\n[Distractor:] El resultado es 3.33.\n[Distractor:] El resultado es 3.0.
+20240830-130959,temperature,0.7
+20240830-130959,prompt,"Escribe una pregunta de test para un curso introductorio de Python\nEscribe primero la pregunta. Debajo, escribe [Respuesta:] y la respuesta correcta. Debajo, escribe tres distractores, cada uno precedido por la etiqueta [Distractor:]"
+20240830-130959,model-fingerprint,1-2c6c4731bbd4c975
+20240830-131000,answer,¿Cuál es la función utilizada para imprimir un mensaje en la consola en Python?\n\n[Respuesta:] print()\n\n[Distractor:] input()\n[Distractor:] read()\n[Distractor:] display()
+20240830-131002,temperature,0.7
+20240830-131002,prompt,"Escribe una pregunta de test para un curso introductorio de Python\nEscribe primero la pregunta. Debajo, escribe [Respuesta:] y la respuesta correcta. Debajo, escribe tres distractores, cada uno precedido por la etiqueta [Distractor:]"
+20240830-131002,model-fingerprint,1-2c6c4731bbd4c975
+20240830-131004,answer,¿Cuál es la función en Python que se utiliza para imprimir un mensaje en la consola?\na) print()\nb) show()\nc) display()\nd) message()\n\n[Respuesta:] a) print()\n\n[Distractor:] b) show()\n[Distractor:] c) display()\n[Distractor:] d) message()
+20240830-131008,temperature,0.7
+20240830-131008,prompt,"Escribe una pregunta de test para un curso introductorio de Python\nEscribe primero la pregunta. Debajo, escribe [Respuesta:] y la respuesta correcta. Debajo, escribe tres distractores, cada uno precedido por la etiqueta [Distractor:]"
+20240830-131008,model-fingerprint,1-2c6c4731bbd4c975
+20240830-131009,answer,¿Cuál es el resultado de la siguiente operación en Python: 5 + 3 * 2?\n\n[Respuesta:] 11\n\n[Distractor:] 16\n[Distractor:] 13\n[Distractor:] 10
+20240830-131012,temperature,0.7
+20240830-131012,prompt,"Escribe una pregunta de test para un curso introductorio de Python\nEscribe primero la pregunta. Debajo, escribe [Respuesta:] y la respuesta correcta. Debajo, escribe tres distractores, cada uno precedido por la etiqueta [Distractor:]"
+20240830-131012,model-fingerprint,1-2c6c4731bbd4c975
+20240830-131013,answer,¿Cuál es la función utilizada en Python para imprimir un mensaje en la consola?\n\n[Respuesta:] print()\n\n[Distractor:] input()\n[Distractor:] read()\n[Distractor:] display()
+20240830-131017,temperature,0.7
+20240830-131017,prompt,"Escribe una pregunta de test para un curso introductorio de Python\nEscribe primero la pregunta. Debajo, escribe [Respuesta:] y la respuesta correcta. Debajo, escribe tres distractores, cada uno precedido por la etiqueta [Distractor:]"
+20240830-131017,model-fingerprint,1-2c6c4731bbd4c975
+20240830-131019,answer,¿Cuál es la función en Python que se utiliza para imprimir un mensaje en la consola?\n\n[Respuesta:] print()\n\n[Distractor:] input()\n[Distractor:] read()\n[Distractor:] display()

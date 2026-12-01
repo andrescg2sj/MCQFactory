@@ -1,0 +1,23 @@
+<profile>
+    <!-- Primera versión de los tipos de pregunta propuestos en el 
+        documento "Tipos de ejercicios - justificación.odt"-->
+    <name>egmod-dif15</name>
+    <content path="data/content/topics3.csv" />
+    <prompt import="egmod-dif10" />
+    <parameters>
+	    <parameter name="question_type">
+    	    <value key="0" name="null"></value>
+            <value key="1" name="indentify-true">La pregunta se referirá a cuál de las opciones propuestas es verdadera.</value>
+            <value key="2" name="indentify-false">La pregunta se referirá a cuál de las opciones propuestas es falsa.</value>
+            <value key="3" name="finish-statement">La pregunta se referirá a seleccionar la opción que completa correctamente la frase comenzada en el enunciado.</value>
+            <value key="4" name="correct-completion">La pregunta pedirá al estudiante que seleccione de entre las opciones el código que hace que el bloque de código sea correcto.</value>
+            <value key="5" name="select-output">La pregunta se referirá al resultado de un bloque de código de ejemplo, que debes generar junto con la pregunta.</value>
+            <value key="6" name="is-code-correct">La pregunta ofrecerá un código erróneo y solicitará identificar algún aspecto de este error: dónde se encuentra el error en el código, qué tipo de error se produce, indicar en qué consiste el error o por qué se produce.</value>
+            <value key="7" name="select-input">La pregunta se referirá a la entrada que el usuario debería introducir para obtener un resultado concreto del código indicado en el enunciado. Debes generar dicho código junto con la pregunta.</value>
+            <value key="8" name="select-value">La pregunta se referirá al valor de una variable en un punto concreto del código, en un momento específico de la ejecución.</value>
+            <value key="9" name="open-type">Elige aleatoriamente el tipo de pregunta.</value>
+            </parameter>
+        </parameters>
+
+    <generative-model>gpt-4o-mini-2024-07-18</generative-model>
+</profile>

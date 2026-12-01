@@ -1,0 +1,10 @@
+  
+Funciones: retorno
+● Una función siempre devolverá una cosa:
+● Si la función no devuelve nada: no tiene return → 
+devuelve None
+● Si devuelve una cosa (ej: un entero): return 
+entero.
+● Si necesitamos que devuelva más de un dato:
+– Puede devolver una lista u otra estructura de memoria 
+que permita guardar varias cosas (ejemplo: tupla).

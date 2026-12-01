@@ -1,0 +1,15 @@
+## Números decimales
+
+●
+  También suelen llamarse reales o de “coma
+  flotante”.
+●
+  Las siguientes operaciones dan como resultado
+  un float:
+   ●
+     int / int.
+   ●
+     Cualquier operación de int con float.
+   ●
+     Cualquier operación de float con float.
+     

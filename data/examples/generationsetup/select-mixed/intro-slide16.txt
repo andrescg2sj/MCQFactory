@@ -1,0 +1,21 @@
+## Operadores booleanos
+
+●
+  Lógicos:
+  ●
+    AND: a and b
+  ●
+    OR: a or b
+  ●
+    NOT: not a
+●
+  Relacionales:
+  ●
+    Igual: ==    (ojo, DOS símbolos de igualdad)
+  ●
+    Distinto: !=
+  ●
+    Mayor: >     Mayor o igual: >=
+  ●
+    Menor: <     Menor o igual: <=
+    

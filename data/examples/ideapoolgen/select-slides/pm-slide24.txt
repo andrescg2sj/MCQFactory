@@ -1,0 +1,7 @@
+  
+Referencias
+● John Sturtz, Real Python.
+● John M. Zelle. Python Programming: An 
+Introduction to Computer Science.
+● Learnbyexample.org.
+● Wikipedia.

@@ -1,0 +1,10 @@
+  
+Funciones: argumentos
+● Una función puede tener de 0 a N argumentos.
+● Argumentos por defecto:
+def saludar(nombre, saludo=”Hola”):
+    print(f’¡{saludo} {nombre}!’)
+● Argumentos por palabras clave (keywords):
+def fecha(dia, mes, anyo):
+    print(f’{dia}/{mes}/{anyo}’)
+>>> fecha(mes=11, dia=22, anyo=2021)

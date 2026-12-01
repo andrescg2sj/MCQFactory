@@ -1,0 +1,9 @@
+## break y continue
+
+●
+  break: rompe el bucle, aunque no se cumpla la
+  condición de salida.
+●
+  continue: deja de ejecutar esta vuelta del bucle,
+  pero continúa con la siguiente.
+  

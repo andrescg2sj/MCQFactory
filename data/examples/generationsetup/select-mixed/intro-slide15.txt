@@ -1,0 +1,13 @@
+## Booleanos
+
+●
+  Una variable booleana solo puede ser True o False.
+  ●
+    Son muy útiles para definir condiciones en alternativas (if) o
+    bucles (for, while, etc.).
+    es_lunes = True
+    if(es_lunes):
+      print('Aumentando las ganas de llorar')
+    else:
+      print('¡¡Ya queda menos para el viernes!!')
+      

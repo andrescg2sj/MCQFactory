@@ -1,0 +1,14 @@
+## Bucles
+                                           
+●
+  Hacer tareas repetitivas es la base de la
+  computación.
+●
+  Diferentes formas de hacerlo:
+   ●
+     for: de 0 a N veces, sabemos cuántas.
+   ●
+     while: de 0 a N veces, a veces no sabemos
+     cuántas.
+     
+     

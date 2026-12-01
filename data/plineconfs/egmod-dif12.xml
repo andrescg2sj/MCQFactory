@@ -1,0 +1,6 @@
+<profile>
+    <content path="data/content/topics3.csv" />
+    <prompt import="egmod-dif10" />
+    <name>egmod-dif12</name>
+    <generative-model>gpt-4o-mini</generative-model>
+</profile>

@@ -1,0 +1,11 @@
+## Hola mundo en fichero
+
+●
+  En hola.py:
+     # Mi primer programa
+     print('Hello world!')
+●
+  Interpretar:
+     python hola.py
+     Hello world!
+     

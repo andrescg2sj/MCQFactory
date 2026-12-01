@@ -1,0 +1,6 @@
+## Hola mundo en consola
+
+python
+>>> print('Hello world!')
+Hello world!
+

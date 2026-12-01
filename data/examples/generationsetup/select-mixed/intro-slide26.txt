@@ -1,0 +1,14 @@
+## Listas
+
+●
+  Tamaño: len, min, max
+  print(len(lista)) # Imprime el tamaño de la lista
+● Insertar en una lista:
+  lista.append(‘mundo’) # Al final
+  lista.insert(2, ‘hola’) # En la posición 2
+  print(l.index(‘hola’)) # ¿En qué posición está
+  ‘hola’?
+●
+  Pertenencia: in
+  print(‘elemento’ in lista) # True si está en la lista
+  

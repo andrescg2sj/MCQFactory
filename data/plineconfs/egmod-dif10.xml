@@ -1,0 +1,14 @@
+<profile>
+    <prompt>
+Escribe una MCQ extremadamente difícil que involucre la siguiente idea: 
+"{idea}"
+                                         
+La pregunta debe referirse a un bloque de código. El código no debe ser sólo ilustrativo, sino que debe ser esencial para entender la pregunta. El código no debe tener comentarios ni nombres que faciliten la comprensión de su funcionamiento.
+
+{question_type}
+                                  
+El formato en que debes escribir la pregunta es el siguiente: Escribe primero la pregunta, sin las opciones. Debajo, escribe [Respuesta:] y la respuesta correcta. Debajo, escribe tres distractores, cada uno precedido por la etiqueta [Distractor:]
+    </prompt>
+    <name>egmod-dif10</name>
+    <generative-model>gpt-4o-mini</generative-model>
+</profile>

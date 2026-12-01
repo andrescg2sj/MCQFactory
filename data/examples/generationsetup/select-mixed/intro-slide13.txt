@@ -1,0 +1,12 @@
+## Precedencia
+
+●
+  ¿Cuánto es 5 * 3 + 2?
+●
+  PEMDAS:
+  1) Paréntesis
+  2) Exponentes
+  3) Multiplicaciones y Divisiones
+  4) Sumas y restas
+    Resultado: 17.
+    

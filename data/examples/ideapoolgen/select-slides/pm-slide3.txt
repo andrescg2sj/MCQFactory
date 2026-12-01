@@ -1,0 +1,7 @@
+  
+Historia
+● Años 60 del s. XX: 
+● Programación en código máquina (binario).
+● Ensamblador (mnemónicos traducidos a binario).
+● Lenguajes con saltos incondicionales (GOTO).
+– Código “spaghetti” → Difícil de mantener.

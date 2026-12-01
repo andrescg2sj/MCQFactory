@@ -1,0 +1,13 @@
+## Conversión de tipos
+
+●
+  Existen maneras de convertir un tipo de datos
+  en otro:
+  ●
+    Promociones (casting):
+       suma = 12 + int(“52”)
+  ●
+    Coerciones: los int se convierten automáticamente
+    a floats aunque no lo pidamos
+       nota = 5.0 + 2
+       

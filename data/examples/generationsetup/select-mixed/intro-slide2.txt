@@ -1,0 +1,16 @@
+## El intérprete de Python
+
+●
+  En otros lenguajes (ej: C):
+  ●
+    Programar → Compilar → Ejecutar
+  ●
+    El código fuente se convierte en binario antes de
+    ejecutar.
+●
+  En Python, normalmente:
+  ●
+    Programar → Interpretar (Ejecutar)
+  ●
+    El código fuente se interpreta y ejecuta al vuelo.
+    

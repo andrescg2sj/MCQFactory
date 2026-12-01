@@ -1,0 +1,13 @@
+## Strings
+
+●
+  Funciones interesantes:
+    print(s.capitalize()) # Primera letra en mayúsculas
+    print(s.lower()) # Todo a minúsculas
+    print(s.upper()) # Todo a mayúsuculas
+    print(s.swapcase()) # Inversión
+    print(s.title()) #Primera letra de cada palabra en
+    mayúsculas
+    print(s.islower()) # Devuelve True si está en
+    minúsculas
+    

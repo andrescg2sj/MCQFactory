@@ -1,0 +1,61 @@
+<profile>
+    <name>chain03</name>
+    <content path="data/content/topics3-1.csv" />
+        <!-- igual que en chain02 -->
+    <system-prompt>Eres un asistente de alta calidad en un curso introductorio sobre programación y pensamiento computacional. El lenguaje de programación usado es Python.
+
+MCQ es sinónimo de "multiple-choice question" o pregunta de opción múltiple.
+
+Cuando te soliciten una MCQ, el formato en que debes escribirla es: Escribe primero la pregunta, sin las opciones. Debajo, escribe [Respuesta:] y la respuesta correcta. Debajo, escribe tres distractores, cada uno precedido por la etiqueta [Distractor:]
+    </system-prompt>
+    <chain>
+        <!-- igual que en chain02 -->
+        <prompt key="1">Escribe una lista de pasos concretos o habilidades cognitivas
+         que puede requerir la comprensión de la siguiente idea para un estudiante de programación.
+    "{idea}"
+                                            
+        </prompt>
+        <prompt key="2">Escribe una MCQ difícil que demuestre una o varias de las habilidades mencionadas en la respuesta anterior.
+                                            
+    La pregunta debe referirse a un bloque de código. El código no debe ser sólo ilustrativo, sino que debe ser esencial para entender la pregunta. El código no debe tener comentarios ni nombres que faciliten la comprensión de su funcionamiento.
+
+    {question_type}
+
+    Insisto en que el ejercicio debe ser difícil, pudiendo alcanzar una dificultad extrema.
+
+    {additional_instructions}
+                                    
+        </prompt>
+    </chain>
+    <parameters>
+        <!-- eliminado el tipo "null" respecto de egmod-dif31 -->
+	    <parameter name="question_type">
+            <value key="1" name="indentify-true">La pregunta se referirá a cuál de las opciones propuestas es verdadera.</value>
+            <value key="2" name="indentify-false">La pregunta se referirá a cuál de las opciones propuestas es falsa.</value>
+            <value key="3" name="finish-statement">La pregunta se referirá a seleccionar la opción que completa correctamente la frase comenzada en el enunciado.</value>
+            <value key="4" name="correct-completion">La pregunta pedirá al estudiante que seleccione de entre las opciones el código que hace que el bloque de código sea correcto. Debe haber una indicación clara del lugar del código en que se insertarían las posibles opciones.</value>
+            <value key="5" name="select-output">La pregunta se referirá al resultado de un bloque de código de ejemplo, que debes generar junto con la pregunta.</value>
+            <value key="6" name="is-code-correct">La pregunta ofrecerá un código erróneo y solicitará identificar algún aspecto de este error: dónde se encuentra el error en el código, qué tipo de error se produce, indicar en qué consiste el error o por qué se produce.</value>
+            <value key="7" name="select-input">La pregunta se referirá a la entrada que el usuario debería introducir para obtener un resultado concreto del código indicado en el enunciado. Debes generar dicho código junto con la pregunta.</value>
+            <value key="8" name="select-value">La pregunta se referirá al valor de una variable en un punto concreto del código, en un momento específico de la ejecución.</value>
+            <value key="9" name="open-type">Elige aleatoriamente el tipo de pregunta.</value>
+        </parameter>
+        <parameter name="additional_instructions">
+                <value key="0">A continuación se dan algunas indicaciones específicas sobre el contenido de la MCQ:
+- En el código no debe haber definiciones de clases de objetos.
+- No uses las librería "pickle" ni "json".
+- No uses "dictionary comprehensions" ni "list comprehensions".
+- No uses funciones anidadas.
+- No emples entrada/salida de ficheros binarios.
+- No preguntes detalles específicos sobre el uso de args, kwargs.
+- No añadas ningún título o comentario introductorio a la pregunta.
+- El código no debe contener la palabra reservada "global".
+- No añadas explicaciones sobre la respuesta correcta o los distractores.
+</value>
+            </parameter>
+
+        
+    </parameters>
+
+    <generative-model>gpt-4o-mini-2024-07-18</generative-model>
+</profile>

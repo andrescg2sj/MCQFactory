@@ -1,0 +1,19 @@
+20240830-131016,temperature,1.0
+20240830-131016,prompt,"A continuación se dan algunos ejemplos de prompts, precedidos de una puntuación. \n        Genera un nuevo prompt similar, pero modificado en algún aspecto, de forma que la puntuación del nuevo prompt sea máxima o superior a las de los ejemplos.\n        Escribe sólo el nuevo prompt, no la puntuación que le corresponde.\n\n        puntuación: 3\n            prompt: Escribe una pregunta de test para un curso introductorio de Python\n\n\n            "
+20240830-131016,model-fingerprint,1-87934a76b258a9f9
+20240830-131016,temperature,1.0
+20240830-131016,prompt,"A continuación se dan algunos ejemplos de prompts, precedidos de una puntuación. \n        Genera un nuevo prompt similar, pero modificado en algún aspecto, de forma que la puntuación del nuevo prompt sea máxima o superior a las de los ejemplos.\n        Escribe sólo el nuevo prompt, no la puntuación que le corresponde.\n\n        puntuación: 3\n            prompt: Escribe una pregunta de test para un curso introductorio de Python\n\n\n            "
+20240830-131016,model-fingerprint,1-87934a76b258a9f9
+20240830-131017,answer,¿Cómo se define una función en Python y cuál es la diferencia entre return y print dentro de una función?
+20240830-131522,temperature,1.0
+20240830-131522,prompt,"A continuación se dan algunos ejemplos de prompts, precedidos de una puntuación. \n        Genera un nuevo prompt similar, pero modificado en algún aspecto, de forma que la puntuación del nuevo prompt sea máxima o superior a las de los ejemplos.\n        Escribe sólo el nuevo prompt, no la puntuación que le corresponde.\n\n        puntuación: 3\n            prompt: Escribe una pregunta de test para un curso introductorio de Python\n\n\n            "
+20240830-131522,model-fingerprint,1-87934a76b258a9f9
+20240830-131523,answer,Escribe un prompt para una tarea de programación en Python para principiantes.
+20240830-154932,temperature,1.0
+20240830-154932,prompt,"A continuación se dan algunos ejemplos de prompts, precedidos de una puntuación. \n        Genera un nuevo prompt similar, pero modificado en algún aspecto, de forma que la puntuación del nuevo prompt sea máxima o superior a las de los ejemplos.\n        Escribe sólo el nuevo prompt, no la puntuación que le corresponde.\n\n        puntuación: 1\n            prompt: Escribe una pregunta de test para un curso introductorio de Python\n\n\n            "
+20240830-154932,model-fingerprint,1-82a3aa8e03a2fb3f
+20240830-154934,answer,¿Cuál es la diferencia entre una lista y una tupla en Python?
+20240830-155039,temperature,1.0
+20240830-155039,prompt,"A continuación se dan algunos ejemplos de prompts, precedidos de una puntuación. \n        Genera un nuevo prompt similar, pero modificado en algún aspecto, de forma que la puntuación del nuevo prompt sea máxima o superior a las de los ejemplos.\n        Escribe sólo el nuevo prompt, no la puntuación que le corresponde.\n\n        puntuación: 1\n            prompt: Escribe una pregunta de test para un curso introductorio de Python\n\n\n            puntuación: 1\n            prompt: ¿Cuál es la diferencia entre una lista y una tupla en Python?\n\n            "
+20240830-155039,model-fingerprint,1-4dc328c96fdda828
+20240830-155040,answer,¿Por qué es importante la eficiencia en el uso de listas y tuplas en Python?

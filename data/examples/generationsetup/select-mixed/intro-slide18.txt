@@ -1,0 +1,14 @@
+## Strings
+
+●
+  Operadores para strings:
+  ●
+    + → concatenar
+    nombre = “Kepa” + “Sakolegi”
+  ●
+    * → copiar n veces (entero)
+    batman = “na” * 20
+  ●
+    in → ¿existe esto dentro del string?
+    “hola” in “hola mundo” # Devuelve True
+

@@ -1,0 +1,4 @@
+## Listas anidadas
+
+x = ['a', ['bb', ['ccc', 'ddd'], 'ee', 'ff'], 'g', ['hh', 'ii'], 'j']
+

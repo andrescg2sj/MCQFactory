@@ -1,0 +1,11 @@
+<profile>
+    <name>from-examples02-f20</name>
+    <description>Create exercises from examples with more than 20 lines of code</description>
+    <content path="data/content/filtered_examples-20.csv" column="Processed Content" />
+    <system-prompt import="chain02" />
+    <prompt import="from-examples01" />
+    <parameters>
+	    <parameter name="question_type" import="egmod-dif31" />
+        <parameter name="additional_instructions" import="chain02" />
+    </parameters>
+</profile>

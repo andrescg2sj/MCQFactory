@@ -1,0 +1,7 @@
+{
+    "version": "0.2.3",
+    "required": ["openai", "cherrypy", "unidecode"],
+    "exclude": ["*.log", "venv", "*~"],
+    "include": ["*.py"],
+    "unittest" : "test"
+}

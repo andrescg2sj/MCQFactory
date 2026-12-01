@@ -1,0 +1,5 @@
+  
+Módulos
+● Además de las funciones built-in, hay programadas muchas otras funciones 
+dentro de módulos que podemos importar:
+from nombreModulo import funcion

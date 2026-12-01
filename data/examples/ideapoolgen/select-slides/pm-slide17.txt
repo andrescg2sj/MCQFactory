@@ -1,0 +1,13 @@
+  
+Funciones: ámbito
+● Las variables definidas dentro de una función solo pueden 
+accederse en ese ámbito:
+def sumatorio(*nums):
+    suma = 0
+    for num in nums:
+        suma = suma + num
+    return suma
+>>> print(suma)
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+NameError: name 'suma' is not defined

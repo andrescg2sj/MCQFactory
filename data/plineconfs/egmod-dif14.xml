@@ -1,0 +1,15 @@
+<profile>
+    <name>egmod-dif14</name>
+    <content path="data/content/topics3.csv" />
+    <prompt import="egmod-dif10" />
+    <parameters>
+	    <parameter name="question_type">
+    	    <value key="0"></value>
+            <value key="1">La pregunta se referirá al resultado de un bloque de código de ejemplo, que debes generar junto con la pregunta.</value>
+            <value key="2">La pregunta se referirá a un bloque de código de ejemplo, al que faltará algún elemento o línea. Debes generar dicho código junto con la pregunta.</value>
+            <value key="3">La pregunta se referirá a un bloque de código de ejemplo, y a la entrada que el usuario debería introducir para obtener un resultado concreto. Debes generar dicho código junto con la pregunta.</value>
+            </parameter>
+        </parameters>
+
+    <generative-model>gpt-4o-mini</generative-model>
+</profile>

@@ -1,0 +1,10 @@
+  
+Programación modular
+● Evolución de la programación estructurada 
+para resolver problemas más grandes.
+● “Divide y vencerás”
+– Problema complejo → subproblemas más simples → 
+dividir otra vez hasta que sea fácil resolver cada parte → 
+módulos.
+● Evitar copiar código → smells!
+● Fomentar la reutilización de código.

@@ -1,0 +1,4 @@
+  
+Funciones built-in
+● En Python hay muchas funciones que no tenemos que 
+programar, están ya programadas (built-in):

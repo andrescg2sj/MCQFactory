@@ -1,0 +1,11 @@
+  
+Historia
+● 1968, Edgser Dijkstra: “Go To Statement 
+Considered Harmful”.
+● Programación estructurada → Todo código tiene 
+que ser:
+– Secuencia: ejecución de una instrucción tras otra.
+– Selección: ejecución de una secuencia u otra, según el 
+valor de una variable booleana (if).
+– Iteración: ejecución de una secuencia mientras una 
+variable booleana sea 'verdadera' (for, while, etc.).

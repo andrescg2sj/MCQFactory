@@ -1,0 +1,11 @@
+  
+Módulos
+● Un módulo tiene una tarea definida.
+● Puede que necesite de otros para llevarla a cabo.
+● También llamados:
+● Subrutinas.
+● Subprogramas.
+● Procedimientos.
+● Funciones.
+● Métodos → nombre preferido en POO.
+● ,,,

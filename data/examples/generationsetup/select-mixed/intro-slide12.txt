@@ -1,0 +1,15 @@
+## Incremento / decremento
+
+●
+  Incremento:
+   ●
+     a=a+1
+   ●
+     a += 1
+●
+  Decremento:
+   ●
+     a=a-1
+   ●
+     a -= 1
+     

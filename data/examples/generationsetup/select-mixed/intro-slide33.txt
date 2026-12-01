@@ -1,0 +1,16 @@
+## Condicionales
+                  
+●
+  También llamadas “alternativas”.
+●
+  Estructuras que cambian el flujo de ejecución
+  de un programa.
+   ●
+     A veces hay que hacer A, otras veces, B.
+   ●
+     ¿Cómo decidir? → en función de una condición.
+     if (puntos > 1000):       if (dinero < 0):
+       vidas = vidas + 1         print(“Bancarrota”)
+                               else:
+                                 print(“Vamos de compras”)
+

@@ -1,0 +1,22 @@
+## Variables
+
+●
+  Asignación múltiple:
+      a, b = 1, 2 # a = 1 y b = 2
+      a, b = b, a # intercambiamos los valores de a y b
+          Operadores aritméticos
+●
+  Suma: 4 + 2
+●
+  Resta: 4 – 2
+●
+  Multiplicación: 4 * 2
+●
+  División: 4 / 2
+●
+  División entera: 5 // 2
+●
+  Resto: 5 % 2
+●
+  Potencia: 5 ** 2
+  

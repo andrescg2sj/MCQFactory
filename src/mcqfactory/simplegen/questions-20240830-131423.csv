@@ -1,0 +1,8 @@
+20240830-131423,temperature,0.7
+20240830-131423,prompt,"Escribe una pregunta de test para un curso introductorio de Python\nEscribe primero la pregunta. Debajo, escribe [Respuesta:] y la respuesta correcta. Debajo, escribe tres distractores, cada uno precedido por la etiqueta [Distractor:]"
+20240830-131423,model-fingerprint,1-2c6c4731bbd4c975
+20240830-131425,answer,¿Cuál es la función de la instrucción 'while' en Python?\n[Respuesta:] Iterar sobre un bloque de código mientras una condición sea verdadera.\n[Distractor:] Realizar una comparación entre dos valores.\n[Distractor:] Definir una función en Python.\n[Distractor:] Crear una lista vacía en Python.
+20240830-131436,answer,¿Cuál es la función utilizada en Python para imprimir un mensaje en la consola?\n\n[Respuesta:] print()\n\n[Distractor:] input()\n[Distractor:] read()\n[Distractor:] write()
+20240830-131439,answer,¿Qué operador se utiliza en Python para elevar un número a una potencia?\n[Respuesta:] **\n[Distractor:] ^ \n[Distractor:] **\n[Distractor:] ^^
+20240830-131454,answer,¿Cuál es la función que se utiliza en Python para obtener la longitud de una lista?\n\n[Respuesta:] len()\n\n[Distractor:] size()\n[Distractor:] count()\n[Distractor:] length()
+20240830-131500,answer,¿Cuál es la función en Python que se utiliza para imprimir un mensaje en la consola?\n\n[Respuesta:] print()\n\n[Distractor:] display()\n[Distractor:] show()\n[Distractor:] message()

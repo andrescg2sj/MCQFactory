@@ -1,0 +1,9 @@
+## Variables
+●
+  En Python los tipos son dinámicos:
+  ●
+    Puedes decir que la variable a es un entero y luego
+    que es un booleano.
+      a = 1
+      a = True
+      

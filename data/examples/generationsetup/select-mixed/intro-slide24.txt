@@ -1,0 +1,11 @@
+## Listas
+
+●
+  Los índices funcionan de forma parecida a los de los strings:
+     a = ['foo', 'bar', 'baz', 'qux', 'quux', 'corge']
+●
+  También se pueden definir rangos ([inicio:fin]) o strides
+  ([inicio:fin:salto]):
+     print(a[0:3])
+     print(a[1:6:2])
+     

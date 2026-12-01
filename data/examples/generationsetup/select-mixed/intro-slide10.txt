@@ -1,0 +1,16 @@
+## Variables
+
+●
+  Nombres de las variables:
+   ●
+      No pueden empezar por número.
+   ●
+      No pueden contener caracteres especiales (!).
+   ●
+      No pueden contener espacios.
+   ●
+      Si necesitamos varias palabras, usamos
+      camelCase:
+           puntosExtraPorPeloteo = 4
+  https://www.python.org/dev/peps/pep-0008/#naming-conventions
+

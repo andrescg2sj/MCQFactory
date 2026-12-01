@@ -1,0 +1,13 @@
+## for
+                    
+  for variable in lista:
+     # código que usa “variable”
+●
+  Ejemplos:
+    for numero in [0, 1, 2, 3, 4, 5]:
+        print(numero)
+    for numero in range(0, 6):
+        print(numero)
+        
+        
+

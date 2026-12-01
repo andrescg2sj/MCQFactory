@@ -1,0 +1,7 @@
+  
+Tuplas
+● Una tupla es algo parecido a una lista 
+inmutable:
+● Agrupa varios valores de manera ordenada.
+● Ejemplo:
+posicion = (1.5, 3.1, 0.6)

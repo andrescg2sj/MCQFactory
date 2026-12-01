@@ -1,0 +1,18 @@
+<profile>
+    <name>from-examples01</name>
+    <description>Profile created from examples01.xml</description>
+    <content path="data/content/merged_examples.csv" column="Processed Content" />
+    <system-prompt import="chain02" />
+    <prompt>Escribe una MCQ relacionada con el siguiente enunciado:
+
+"{idea}"
+
+La pregunta debe referirse a un bloque de código. El código debe ser esencial para entender la pregunta. Los nombres de funciones y variables en el código deben estar ofuscados, no deben ser descriptivos ni explícitos de su propósito.
+
+La pregunta no debe resultar obvia, sino suponer un reto para el estudiante. Los distractores deben parecer opciones posibles, pero no ser respuestas válidas.
+</prompt>
+    <parameters>
+	    <parameter name="question_type" import="egmod-dif31" />
+        <parameter name="additional_instructions" import="chain02" />
+    </parameters>
+</profile>
