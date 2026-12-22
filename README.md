@@ -1,7 +1,7 @@
 # MCQFactory
 LLM-powered MCQ generation tools
 
-This is tool is being developed as a part of a doctoral research.
+This tool is being developed as a part of a doctoral research.
 
 ## Setup
 
