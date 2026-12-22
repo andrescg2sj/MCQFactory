@@ -1,4 +1,5 @@
 
+import os
 import unittest
 
 from mcqfactory.exercises.types import SingleAnswerMCQ
@@ -24,6 +25,8 @@ class TestOutput(unittest.TestCase):
 
         metadata = {"pipeline": "test-pipeline", "register": "0"}
         path = "out/test/"
+        if not os.path.exists(path):
+            os.makedirs(path,exist_ok=True)
         writer = MCQWriter(path)
         data = {"question": "What is a Python?",
                 "answer": "A programming language",
