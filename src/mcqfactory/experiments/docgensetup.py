@@ -369,6 +369,7 @@ def main():
     pass
 
 if __name__ == "__main__":
-
+    if not os.path.exists("out/"):
+        os.mkdir("out")
 
     main()
